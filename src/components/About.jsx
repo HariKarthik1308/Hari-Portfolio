@@ -56,7 +56,7 @@ const About = () => {
                 { label: 'Degree', value: 'B.E. - Computer Science & Engineering' },
                 { label: 'Email', value: 'harikarthik437@gmail.com' },
                 { label: 'Focus', value: 'Software & Web Development' },
-                { label: 'Status', value: 'Internship (Currently Pursuing)' },
+                { label: 'Status', value: 'Internship (Completed)' },
               ].map(({ label, value }) => (
                 <div key={label} className="flex items-start gap-3 py-2 border-b border-white/5 last:border-0">
                   <span className="text-slate-500 text-sm w-20 flex-shrink-0">{label}</span>

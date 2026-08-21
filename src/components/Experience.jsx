@@ -51,11 +51,11 @@ const Experience = () => {
               <div className="flex flex-wrap gap-2">
                 <span className="px-3 py-1.5 bg-green-500/10 border border-green-500/30 text-green-400 text-xs font-semibold rounded-full flex items-center gap-1.5">
                   <span className="w-1.5 h-1.5 rounded-full bg-green-400 animate-pulse" />
-                  Currently Pursuing
+                  Completed
                 </span>
                 <span className="px-3 py-1.5 glass border border-white/10 text-slate-400 text-xs rounded-full flex items-center gap-1.5">
                   <FiCalendar size={11} />
-                  June 2026 – Present
+                  June 2026 – July 2026
                 </span>
               </div>
             </div>

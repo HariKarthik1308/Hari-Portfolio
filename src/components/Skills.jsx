@@ -10,7 +10,7 @@ const skillCategories = [
     borderColor: 'border-violet-500/20',
     bgColor: 'bg-violet-500/5',
     skills: [
-      { name: 'Java', level: 80 },
+      { name: 'Java', level: 60 },
       { name: 'Python', level: 75 },
       { name: 'JavaScript', level: 85 },
     ],

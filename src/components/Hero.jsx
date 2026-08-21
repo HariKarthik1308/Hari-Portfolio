@@ -104,7 +104,7 @@ const Hero = () => {
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.7 }}
             >
-              <a href="/Hari-N-Resume.pdf" download="Hari-N-Resume.pdf" className="btn-primary flex items-center gap-2">
+              <a href="/hari- Resume.pdf" download="hari- Resume.pdf" className="btn-primary flex items-center gap-2">
                 <FiDownload size={16} />
                 <span>Download Resume</span>
               </a>

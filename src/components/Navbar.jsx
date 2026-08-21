@@ -88,8 +88,8 @@ const Navbar = () => {
           {/* CTA + Mobile toggle */}
           <div className="flex items-center gap-3">
             <a
-              href="/Hari-N-Resume.pdf"
-              download="Hari-N-Resume.pdf"
+              href="/hari- Resume.pdf"
+              download="hari- Resume.pdf"
               className="hidden md:flex btn-primary text-sm py-2 px-4"
             >
               <span>Resume</span>
@@ -168,8 +168,8 @@ const Navbar = () => {
                 className="pt-2"
               >
                 <a
-                  href="/Hari-N-Resume.pdf"
-                  download="Hari-N-Resume.pdf"
+                  href="/hari- Resume.pdf"
+                  download="hari- Resume.pdf"
                   onClick={() => setMenuOpen(false)}
                   className="block btn-primary text-center py-3"
                 >

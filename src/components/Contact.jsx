@@ -108,7 +108,7 @@ const Contact = () => {
             </div>
             <div>
               <p className="text-white font-semibold text-sm">Currently Available</p>
-              <p className="text-slate-500 text-xs mt-0.5">Open to internships, freelance, and full-time roles</p>
+              <p className="text-slate-500 text-xs mt-0.5">Open to job,and full-time roles</p>
             </div>
           </div>
         </motion.div>
